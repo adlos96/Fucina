@@ -23,7 +23,7 @@
 ### Le parti
 | Parte | Dove | Cosa fa |
 |---|---|---|
-| **Core** | `crates/fucina-core` | Citt¨¤, orde fino a oltre 100.000 zombie, suono, corpi. Niente grafica. |
+| **Core** | `crates/fucina-core` | Citta, orde fino a oltre 100.000 zombie, suono, corpi. Niente grafica. |
 | **Regole JS** | `crates/fucina-js`, `js/` | Le regole di ogni gioco. Moduli pronti: civili, traffico, squadre, base, zone. |
 | **Vista** | `crates/fucina-bevy` | La grafica: disegna lo stato, non lo cambia. |
 | **Lab** | `crates/fucina-lab` | Prove senza finestra: bot, misure, `controlla`, foto, server MCP per le IA. |
