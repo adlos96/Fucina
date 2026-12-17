@@ -18,12 +18,14 @@
 
 ## Italiano
 
+L'IA scrive le regole, il motore le fa girare **sempre nello stesso modo**, una persona guarda, prova e decide.
+
 **Indice:** [Le parti](#le-parti) | [Installare](#installare) | [Usare su Windows](#usare-su-windows) | [Usare su Linux](#usare-su-linux) | [Studio](#lo-studio-f12) | [Cartelle](#cartelle) | [Regole](#regole-del-progetto) | [Documenti](#documenti) | [Prossimi passi](#prossimi-passi)
 
 ### Le parti
 | Parte | Dove | Cosa fa |
 |---|---|---|
-| **Core** | `crates/fucina-core` | Citta, orde fino a oltre 100.000 zombie, suono, corpi. Niente grafica. |
+| **Core** | `crates/fucina-core` | Citt¨¤, orde fino a oltre 100.000 zombie, suono, corpi. Niente grafica. |
 | **Regole JS** | `crates/fucina-js`, `js/` | Le regole di ogni gioco. Moduli pronti: civili, traffico, squadre, base, zone. |
 | **Vista** | `crates/fucina-bevy` | La grafica: disegna lo stato, non lo cambia. |
 | **Lab** | `crates/fucina-lab` | Prove senza finestra: bot, misure, `controlla`, foto, server MCP per le IA. |
@@ -108,6 +110,8 @@ AI/
 ---
 
 ## English
+
+The AI writes the rules, the engine runs them **exactly the same every time**, a person watches, tests and decides.
 
 ### Parts
 | Part | Where | What it does |
